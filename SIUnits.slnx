@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConversationCalculator/ConversationCalculator.csproj" />
+  <Project Path="ConversationsCalculator/SIUnits.Cli.csproj" />
+</Solution>
